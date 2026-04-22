@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ready Set Mechanic! | 24/7 Mobile Mechanic in Kinglake West</title>
+    <meta
+      name="description"
+      content="Ready Set Mechanic! is your 24/7 mobile mechanic in Kinglake West. Fast roadside assistance, EFI diagnostics, brake and clutch repairs, and logbook servicing."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="mechanic-bg bg-slate-950 pb-24 font-sans text-white antialiased md:pb-0">
+    <header
+      id="site-header"
+      class="sticky top-0 z-50 border-b border-slate-700 bg-slate-900/95 backdrop-blur"
+    >
+      <div
+        class="mx-auto flex w-full max-w-6xl items-center justify-between gap-3 px-4 py-3"
+      >
+        <a href="#top" class="flex items-center gap-2">
+          <span
+            class="logo-gear inline-flex h-9 w-9 items-center justify-center rounded-lg bg-orange-500 text-white"
+          >
+            <i class="fa-solid fa-wrench text-sm"></i>
+          </span>
+          <span class="text-sm font-extrabold tracking-wide text-white sm:text-base">
+            READY SET MECHANIC!
+          </span>
+        </a>
+
+        <a
+          href="tel:0421782963"
+          class="inline-flex items-center rounded-xl bg-orange-500 px-4 py-3 text-xs font-bold text-white shadow-lg shadow-orange-900/30 transition-transform transition-colors duration-300 hover:-translate-y-0.5 hover:bg-orange-400 sm:text-sm"
+        >
+          Call Now: 0421 78 2963
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section id="top" class="fade-in-section relative isolate overflow-hidden">
+        <div
+          class="hero-media parallax-layer absolute inset-0"
+          data-parallax-speed="0.34"
+          data-parallax-limit="92"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1600&q=80"
+            alt="Professional mobile mechanic van parked beside a country road in a rustic Kinglake West style setting."
+            class="hero-image absolute inset-0 h-full w-full object-cover"
+          />
+        </div>
+        <div
+          class="hero-grit parallax-layer absolute inset-0"
+          data-parallax-speed="-0.2"
+          data-parallax-limit="62"
+        ></div>
+        <div class="absolute inset-0 bg-orange-500/20"></div>
+        <div class="absolute inset-0 bg-slate-900/35"></div>
+
+        <div class="relative mx-auto max-w-6xl px-4 py-16 sm:py-20">
+          <div
+            class="hero-panel parallax-layer max-w-2xl rounded-2xl border border-slate-200/80 bg-white/90 p-6 shadow-2xl backdrop-blur"
+            data-parallax-speed="-0.12"
+            data-parallax-limit="28"
+          >
+            <p
+              class="hero-kicker mb-3 inline-flex items-center gap-2 rounded-full border border-orange-200 bg-orange-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-orange-700"
+            >
+              <i class="fa-solid fa-truck-fast"></i>
+              Local 24/7 Response Team
+            </p>
+            <h1
+              class="hero-title text-3xl font-extrabold leading-tight text-slate-900 sm:text-4xl"
+            >
+              24/7 Mobile Mechanic. Fast, Reliable, We Come to Kinglake West.
+            </h1>
+            <p class="mt-4 text-base leading-relaxed text-slate-700">
+              Don't wait hours for a tow. Ready Set Mechanic! provides expert
+              diagnostics and repairs wherever you are.
+            </p>
+
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="tel:0421782963"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-orange-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-orange-900/30 transition-transform transition-colors duration-300 hover:-translate-y-0.5 hover:bg-orange-400"
+              >
+                <i class="fa-solid fa-phone"></i>
+                Emergency Assistance 0421 78 2963
+              </a>
+              <a
+                href="#book"
+                class="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-slate-200 px-5 py-3 text-sm font-bold text-slate-900 transition-transform transition-colors duration-300 hover:-translate-y-0.5 hover:bg-slate-300"
+              >
+                Book Logbook Service
+              </a>
+            </div>
+            <a
+              href="#serviced"
+              class="mt-4 inline-flex items-center gap-2 text-sm font-bold text-orange-600 underline-offset-4 transition-colors duration-300 hover:text-orange-500 hover:underline"
+            >
+              <i class="fa-solid fa-arrow-down"></i>
+              View All Services
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="service-area"
+        class="industrial-section border-y border-slate-800 bg-slate-900 py-14"
+      >
+        <div class="mx-auto max-w-6xl px-4">
+          <div
+            class="service-area-head parallax-layer mx-auto max-w-3xl text-center"
+            data-parallax-speed="-0.06"
+            data-parallax-limit="14"
+          >
+            <p
+              class="service-area-kicker inline-flex items-center gap-2 rounded-full border border-orange-500/40 bg-orange-500/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-orange-300"
+            >
+              <i class="fa-solid fa-location-crosshairs"></i>
+              Coverage Zone
+            </p>
+            <h2 class="section-title mt-3 text-center text-2xl font-extrabold text-white">
+              Serving Kinglake West &amp; Surrounding Suburbs.
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">
+              Based in Kinglake West, our mobile workshop covers nearby hills and
+              townships with diagnostics gear, roadside tools, and after-hours
+              support.
+            </p>
+          </div>
+
+          <div class="mt-8 grid gap-6 lg:grid-cols-[1.2fr_1fr]">
+            <div
+              class="map-panel parallax-layer rounded-2xl border border-slate-700 bg-slate-800 p-4"
+              data-parallax-speed="0.15"
+              data-parallax-limit="24"
+            >
+              <svg
+                viewBox="0 0 620 340"
+                class="h-auto w-full"
+                role="img"
+                aria-labelledby="service-map-title service-map-desc"
+              >
+                <title id="service-map-title">Service coverage route map</title>
+                <desc id="service-map-desc">
+                  Stylized route map showing Kinglake West dispatch at the center
+                  with connected service paths to Whittlesea, Toolangi, Flowerdale,
+                  and Strathewen plus indicative response times.
+                </desc>
+                <defs>
+                  <linearGradient id="route-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#FDBA74" />
+                    <stop offset="100%" stop-color="#F97316" />
+                  </linearGradient>
+                  <radialGradient id="coverage-glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#F97316" stop-opacity="0.38" />
+                    <stop offset="100%" stop-color="#F97316" stop-opacity="0" />
+                  </radialGradient>
+                  <marker
+                    id="route-arrow"
+                    markerWidth="8"
+                    markerHeight="8"
+                    refX="7"
+                    refY="4"
+                    orient="auto"
+                    markerUnits="strokeWidth"
+                  >
+                    <path d="M0,0 L8,4 L0,8 Z" fill="#FB923C" />
+                  </marker>
+                  <filter id="base-glow" x="-35%" y="-35%" width="170%" height="170%">
+                    <feGaussianBlur stdDeviation="2.4" result="glow" />
+                    <feMerge>
+                      <feMergeNode in="glow" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                </defs>
+
+                <rect x="0" y="0" width="620" height="340" rx="16" fill="#0F172A" />
+
+                <g opacity="0.18" stroke="#334155" stroke-width="2" fill="none">
+                  <path d="M24 70 C 124 30, 246 38, 380 82 C 470 112, 556 160, 598 200" />
+                  <path d="M16 238 C 130 212, 246 202, 346 236 C 450 272, 534 284, 610 258" />
+                  <path d="M82 302 C 170 228, 210 164, 318 126 C 410 94, 494 72, 594 60" />
+                </g>
+
+                <circle cx="308" cy="170" r="118" fill="url(#coverage-glow)" />
+                <circle
+                  cx="308"
+                  cy="170"
+                  r="94"
+                  fill="none"
+                  stroke="#334155"
+                  stroke-width="2"
+                  stroke-dasharray="6 8"
+                />
+                <circle
+                  cx="308"
+                  cy="170"
+                  r="126"
+                  fill="none"
+                  stroke="#1E293B"
+                  stroke-width="2"
+                  stroke-dasharray="10 10"
+                />
+
+                <g
+                  fill="none"
+                  stroke="url(#route-gradient)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  marker-end="url(#route-arrow)"
+                >
+                  <path d="M308 170 C 260 145, 216 116, 154 92" />
+                  <path d="M308 170 C 360 140, 418 112, 468 88" />
+                  <path d="M308 170 C 256 202, 216 228, 168 248" />
+                  <path d="M308 170 C 368 194, 420 214, 468 236" />
+                </g>
+
+                <g>
+                  <circle cx="308" cy="170" r="23" fill="#F97316" filter="url(#base-glow)" />
+                  <circle cx="308" cy="170" r="12" fill="#FDBA74" />
+                </g>
+
+                <g fill="#E2E8F0">
+                  <circle cx="154" cy="92" r="9" />
+                  <circle cx="468" cy="88" r="9" />
+                  <circle cx="168" cy="248" r="9" />
+                  <circle cx="468" cy="236" r="9" />
+                </g>
+
+                <g font-family="Inter, sans-serif">
+                  <g transform="translate(270,206)">
+                    <rect x="-62" y="-12" width="126" height="34" rx="8" fill="#0B1220" stroke="#334155" />
+                    <text x="0" y="1" text-anchor="middle" fill="#E2E8F0" font-size="12" font-weight="700">
+                      Kinglake West
+                    </text>
+                    <text x="0" y="15" text-anchor="middle" fill="#FB923C" font-size="11" font-weight="700">
+                      Dispatch Base
+                    </text>
+                  </g>
+
+                  <g transform="translate(88,58)">
+                    <rect x="0" y="0" width="118" height="36" rx="8" fill="#0B1220" stroke="#334155" />
+                    <text x="12" y="15" fill="#E2E8F0" font-size="12" font-weight="700">Whittlesea</text>
+                    <text x="12" y="29" fill="#FB923C" font-size="11" font-weight="700">25-35 min</text>
+                  </g>
+
+                  <g transform="translate(482,52)">
+                    <rect x="0" y="0" width="112" height="36" rx="8" fill="#0B1220" stroke="#334155" />
+                    <text x="12" y="15" fill="#E2E8F0" font-size="12" font-weight="700">Toolangi</text>
+                    <text x="12" y="29" fill="#FB923C" font-size="11" font-weight="700">20-30 min</text>
+                  </g>
+
+                  <g transform="translate(86,248)">
+                    <rect x="0" y="0" width="120" height="36" rx="8" fill="#0B1220" stroke="#334155" />
+                    <text x="12" y="15" fill="#E2E8F0" font-size="12" font-weight="700">Flowerdale</text>
+                    <text x="12" y="29" fill="#FB923C" font-size="11" font-weight="700">30-40 min</text>
+                  </g>
+
+                  <g transform="translate(480,236)">
+                    <rect x="0" y="0" width="126" height="36" rx="8" fill="#0B1220" stroke="#334155" />
+                    <text x="12" y="15" fill="#E2E8F0" font-size="12" font-weight="700">Strathewen</text>
+                    <text x="12" y="29" fill="#FB923C" font-size="11" font-weight="700">15-25 min</text>
+                  </g>
+                </g>
+              </svg>
+              <div class="map-legend mt-4 grid grid-cols-2 gap-2 text-xs font-bold text-slate-200">
+                <span class="legend-chip rounded-lg border border-slate-600 bg-slate-900/70 px-3 py-2">
+                  <i class="fa-solid fa-location-dot text-orange-400"></i>
+                  Dispatch Base
+                </span>
+                <span class="legend-chip rounded-lg border border-slate-600 bg-slate-900/70 px-3 py-2">
+                  <i class="fa-solid fa-route text-orange-400"></i>
+                  Coverage Routes
+                </span>
+              </div>
+            </div>
+
+            <div class="coverage-grid grid gap-3 self-center">
+              <article
+                class="coverage-card suburb-chip flex items-center justify-between gap-3 rounded-xl border border-slate-700 bg-slate-800 px-4 py-4"
+              >
+                <div>
+                  <p class="coverage-name text-sm font-extrabold text-white">Kinglake West</p>
+                  <p class="coverage-note text-xs text-slate-300">Primary dispatch hub</p>
+                </div>
+                <span class="coverage-eta rounded-md bg-orange-500/20 px-2 py-1 text-xs font-bold text-orange-300"
+                  >10-20 min</span
+                >
+              </article>
+              <article
+                class="coverage-card suburb-chip flex items-center justify-between gap-3 rounded-xl border border-slate-700 bg-slate-800 px-4 py-4"
+              >
+                <div>
+                  <p class="coverage-name text-sm font-extrabold text-white">Strathewen</p>
+                  <p class="coverage-note text-xs text-slate-300">Regular roadside route</p>
+                </div>
+                <span class="coverage-eta rounded-md bg-orange-500/20 px-2 py-1 text-xs font-bold text-orange-300"
+                  >15-25 min</span
+                >
+              </article>
+              <article
+                class="coverage-card suburb-chip flex items-center justify-between gap-3 rounded-xl border border-slate-700 bg-slate-800 px-4 py-4"
+              >
+                <div>
+                  <p class="coverage-name text-sm font-extrabold text-white">Toolangi</p>
+                  <p class="coverage-note text-xs text-slate-300">On-call diagnostics coverage</p>
+                </div>
+                <span class="coverage-eta rounded-md bg-orange-500/20 px-2 py-1 text-xs font-bold text-orange-300"
+                  >20-30 min</span
+                >
+              </article>
+              <article
+                class="coverage-card suburb-chip flex items-center justify-between gap-3 rounded-xl border border-slate-700 bg-slate-800 px-4 py-4"
+              >
+                <div>
+                  <p class="coverage-name text-sm font-extrabold text-white">Whittlesea</p>
+                  <p class="coverage-note text-xs text-slate-300">Breakdown and service bookings</p>
+                </div>
+                <span class="coverage-eta rounded-md bg-orange-500/20 px-2 py-1 text-xs font-bold text-orange-300"
+                  >25-35 min</span
+                >
+              </article>
+              <article
+                class="coverage-card suburb-chip flex items-center justify-between gap-3 rounded-xl border border-slate-700 bg-slate-800 px-4 py-4"
+              >
+                <div>
+                  <p class="coverage-name text-sm font-extrabold text-white">Flowerdale</p>
+                  <p class="coverage-note text-xs text-slate-300">After-hours support area</p>
+                </div>
+                <span class="coverage-eta rounded-md bg-orange-500/20 px-2 py-1 text-xs font-bold text-orange-300"
+                  >30-40 min</span
+                >
+              </article>
+            </div>
+          </div>
+
+          <div class="mt-6 grid gap-3 sm:grid-cols-3">
+            <div class="service-benefit rounded-xl border border-slate-700 bg-slate-900/70 px-4 py-3">
+              <i class="fa-solid fa-truck-medical text-orange-500"></i>
+              <div>
+                <p class="text-sm font-bold text-white">No Tow Needed</p>
+                <p class="text-xs text-slate-300">Most faults fixed on-site with workshop-grade tools.</p>
+              </div>
+            </div>
+            <div class="service-benefit rounded-xl border border-slate-700 bg-slate-900/70 px-4 py-3">
+              <i class="fa-solid fa-microchip text-orange-500"></i>
+              <div>
+                <p class="text-sm font-bold text-white">EFI &amp; Scan Tools</p>
+                <p class="text-xs text-slate-300">Real diagnostics first, repairs second.</p>
+              </div>
+            </div>
+            <div class="service-benefit rounded-xl border border-slate-700 bg-slate-900/70 px-4 py-3">
+              <i class="fa-solid fa-clock text-orange-500"></i>
+              <div>
+                <p class="text-sm font-bold text-white">24/7 Callouts</p>
+                <p class="text-xs text-slate-300">Emergency response for late-night breakdowns.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="serviced" class="industrial-section fade-in-section bg-slate-950 py-14">
+        <div class="mx-auto max-w-6xl px-4">
+          <h2 class="section-title text-center text-2xl font-extrabold text-white">
+            Core Services
+          </h2>
+          <p class="mx-auto mt-3 max-w-2xl text-center text-sm text-slate-300">
+            Fast response, clear advice, and proper repairs from a local mobile mechanic.
+          </p>
+
+          <div class="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4">
+            <article
+              class="service-card rounded-2xl border border-slate-700 bg-slate-900 p-4 transition duration-300 hover:scale-105 hover:shadow-xl"
+            >
+              <i class="fa-solid fa-truck-medical text-2xl text-orange-500"></i>
+              <h3 class="mt-3 text-sm font-bold text-white">Roadside Assist</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-300">
+                Rapid breakdown response and on-site fixes to get you moving safely.
+              </p>
+            </article>
+            <article
+              class="service-card rounded-2xl border border-slate-700 bg-slate-900 p-4 transition duration-300 hover:scale-105 hover:shadow-xl"
+            >
+              <i class="fa-solid fa-gauge-high text-2xl text-orange-500"></i>
+              <h3 class="mt-3 text-sm font-bold text-white">Diagnostics</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-300">
+                EFI diagnostics, fault code tracing, and clear explanations before repairs.
+              </p>
+            </article>
+            <article
+              class="service-card rounded-2xl border border-slate-700 bg-slate-900 p-4 transition duration-300 hover:scale-105 hover:shadow-xl"
+            >
+              <i class="fa-solid fa-screwdriver-wrench text-2xl text-orange-500"></i>
+              <h3 class="mt-3 text-sm font-bold text-white">Brake &amp; Clutch</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-300">
+                Brake and clutch checks, replacements, and adjustments done on-site.
+              </p>
+            </article>
+            <article
+              class="service-card rounded-2xl border border-slate-700 bg-slate-900 p-4 transition duration-300 hover:scale-105 hover:shadow-xl"
+            >
+              <i class="fa-solid fa-clipboard-check text-2xl text-orange-500"></i>
+              <h3 class="mt-3 text-sm font-bold text-white">Logbook Service</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-300">
+                Logbook servicing that keeps your warranty and your vehicle reliable.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="fade-in-section bg-slate-100 py-14 text-slate-700">
+        <div class="mx-auto max-w-6xl px-4">
+          <h2 class="section-title text-center text-2xl font-extrabold text-slate-900">
+            Trusted by Your Locals in Kinglake West.
+          </h2>
+          <p class="mt-2 text-center text-sm font-bold text-slate-700">4.7 Star Service</p>
+
+          <div class="mt-8 grid gap-4 md:grid-cols-3">
+            <article class="review-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <div class="text-orange-500">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <h3 class="mt-3 font-bold text-slate-900">Liam - Kinglake West</h3>
+              <p class="mt-2 text-sm text-slate-600">
+                Came out in 20 mins on a Sunday night. Life saver!
+              </p>
+            </article>
+            <article class="review-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <div class="text-orange-500">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <h3 class="mt-3 font-bold text-slate-900">Amelia - Flowerdale</h3>
+              <p class="mt-2 text-sm text-slate-600">
+                Sorted my EFI issue quickly and explained everything in plain English.
+              </p>
+            </article>
+            <article class="review-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <div class="text-orange-500">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <h3 class="mt-3 font-bold text-slate-900">Noah - Whittlesea</h3>
+              <p class="mt-2 text-sm text-slate-600">
+                Great pricing, no fuss, and proper professional service.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="book" class="industrial-section bg-slate-900 py-14">
+        <div class="mx-auto max-w-6xl px-4">
+          <div
+            class="book-panel fade-in-section mx-auto max-w-2xl rounded-2xl border border-slate-700 bg-slate-950 p-6"
+          >
+            <h2 class="section-title text-center text-2xl font-extrabold text-white">
+              Request a Mobile Service Quote.
+            </h2>
+
+            <form id="quote-form" class="mt-6 space-y-4" novalidate>
+              <div>
+                <label for="name" class="mb-1 block text-sm font-bold text-slate-200">
+                  Name
+                </label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  required
+                  class="w-full rounded-xl border border-slate-600 bg-slate-900 px-4 py-3 text-white placeholder-slate-400 outline-none transition-colors focus:border-orange-500"
+                  placeholder="Your full name"
+                />
+              </div>
+              <div>
+                <label for="phone" class="mb-1 block text-sm font-bold text-slate-200">
+                  Phone
+                </label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  required
+                  class="w-full rounded-xl border border-slate-600 bg-slate-900 px-4 py-3 text-white placeholder-slate-400 outline-none transition-colors focus:border-orange-500"
+                  placeholder="Best callback number"
+                />
+              </div>
+              <div>
+                <label for="problem" class="mb-1 block text-sm font-bold text-slate-200">
+                  Describe Vehicle Problem (Year/Make/Model)
+                </label>
+                <textarea
+                  id="problem"
+                  name="problem"
+                  rows="4"
+                  required
+                  class="w-full rounded-xl border border-slate-600 bg-slate-900 px-4 py-3 text-white placeholder-slate-400 outline-none transition-colors focus:border-orange-500"
+                  placeholder="Example: 2016 Toyota Hilux - engine light on and rough idle."
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="inline-flex w-full items-center justify-center rounded-xl bg-orange-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-orange-900/30 transition-transform transition-colors duration-300 hover:-translate-y-0.5 hover:bg-orange-400"
+              >
+                Get A Free Quote
+              </button>
+              <p class="text-center text-xs text-slate-400">
+                For immediate emergencies, please call the number above.
+              </p>
+              <p
+                id="form-feedback"
+                class="min-h-4 text-center text-xs font-bold text-emerald-400"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-mech border-t border-slate-800 bg-slate-950 py-10">
+      <div class="mx-auto max-w-6xl px-4 text-center">
+        <h2 class="text-lg font-extrabold text-white">Ready Set Mechanic!</h2>
+        <p class="mt-2 text-sm text-slate-300">124 Kestrel Ln, Kinglake West, VIC</p>
+        <p class="mt-1 text-sm text-slate-300">Phone: 0421 78 2963</p>
+        <p
+          class="mx-auto mt-3 inline-flex rounded-full border border-orange-400/40 bg-orange-500/20 px-3 py-1 text-sm font-bold text-orange-400"
+        >
+          OPEN 24/7
+        </p>
+        <div class="mt-4 flex items-center justify-center gap-4 text-slate-300">
+          <a
+            href="#"
+            aria-label="Facebook"
+            class="transition-colors duration-300 hover:text-orange-500"
+          >
+            <i class="fa-brands fa-facebook text-xl"></i>
+          </a>
+          <a
+            href="#"
+            aria-label="Google Business"
+            class="transition-colors duration-300 hover:text-orange-500"
+          >
+            <i class="fa-brands fa-google text-xl"></i>
+          </a>
+        </div>
+        <p class="mt-5 text-xs text-slate-500">
+          &copy; <span id="year"></span> Ready Set Mechanic! All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <a
+      href="tel:0421782963"
+      class="sticky-call-btn fixed bottom-4 left-1/2 z-50 flex -translate-x-1/2 items-center gap-2 rounded-full bg-orange-500 px-6 py-3 text-sm font-bold text-white shadow-2xl shadow-orange-900/40 transition-transform transition-colors duration-300 hover:-translate-y-0.5 hover:bg-orange-400 md:hidden"
+    >
+      <i class="fa-solid fa-phone"></i>
+      Click to Call 24/7
+    </a>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
